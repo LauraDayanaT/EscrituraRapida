@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"com.escriturarapida","l":"GameController"},{"p":"com.escriturarapida","l":"Main"},{"p":"<Unnamed>","l":"Main"}];updateSearchResults();

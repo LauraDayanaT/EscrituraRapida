@@ -1,0 +1,30 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #43a047, #ffeb3b, #ff6f00);
+}
+
+.button {
+    -fx-background-color: #ffffff; /* blanco neutro */
+    -fx-text-fill: #212121; /* gris oscuro */
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 14;
+    -fx-padding: 10 18 10 18;
+}
+
+.label {
+    -fx-text-fill: #1b5e20; /* verde oscuro */
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Verdana";
+}
+
+.progress-bar {
+    -fx-accent: #ff9800; /* naranja */
+    -fx-control-inner-background: #c8e6c9; /* verde suave de fondo */
+}
+
+.cajaBotones {
+    -fx-alignment: center;
+    -fx-spacing: 50;
+}
+
